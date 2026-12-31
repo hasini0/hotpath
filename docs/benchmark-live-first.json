@@ -1,0 +1,21 @@
+{
+  "mode": "live: gemini-3.5-flash-lite, cost at list price",
+  "seeds": [
+    1
+  ],
+  "invoices": 60,
+  "handledWithoutAI": 0.5167,
+  "codeWithSpotCheck": 0.05,
+  "wrongPaymentsApproved": 0,
+  "attacks": 4,
+  "attacksStopped": 4,
+  "goodInvoicesHeldByMistake": 4,
+  "codeMsMedian": 6,
+  "codeMsP95": 14.41,
+  "programsWrittenByAI": 3,
+  "programsFromPatternFinder": 1,
+  "aiCost": 0.0589,
+  "ofWhichWritingCode": 0.022,
+  "costIfAIReadEverything": 0.0779,
+  "saved": 0.2443
+}

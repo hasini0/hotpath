@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hotpath: the AI agent that works itself out of a job</title>
+<meta name="description" content="AI agents read supplier invoices, then write and test code that does it without them. When something changes, they step back in.">
+<link rel="icon" href="/icon.svg">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <img src="/icon.svg" alt="" width="32" height="32">
+  <strong>Hotpath</strong>
+  <button id="mode" class="mode" aria-haspopup="dialog"></button>
+  <span class="grow"></span>
+  <label class="switch"><input type="checkbox" id="ai" role="switch" checked><span class="track"></span><span id="aiText">AI is on</span></label>
+  <button id="reset" class="quiet">Start over</button>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="pitch">
+      <h1>The AI agent that works itself out of a job</h1>
+      <p>AI agents read each supplier's invoices, then write and test code that does it without them. When something changes, they step back in.</p>
+      <div class="row">
+        <button id="story" class="primary">Watch the one-minute demo</button>
+        <button id="auto">Send invoices myself</button>
+      </div>
+    </div>
+    <div class="figures" aria-live="off">
+      <div class="big"><b id="share">0%</b><span>of the last <i id="shareN">20</i> invoices needed no AI</span></div>
+      <dl>
+        <div><dt>Wrong or fraudulent payments</dt><dd id="wrong">0</dd></div>
+        <div><dt>AI cost so far</dt><dd id="cost">$0</dd></div>
+        <div><dt id="speedLabel">Time per invoice on code</dt><dd id="speed">–</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <p id="caption" class="caption" role="status" hidden></p>
+
+  <div class="grid">
+    <div class="col">
+    <section class="lanes" aria-labelledby="lanesTitle">
+      <div class="head">
+        <h2 id="lanesTitle">Suppliers</h2>
+        <ul class="key">
+          <li><i class="dot ai"></i>Read by AI</li><li><i class="dot code"></i>Handled by code</li><li><i class="dot held">!</i>Held for a person</li><li><i class="dot waiting"></i>Waiting for AI</li>
+        </ul>
+      </div>
+      <div id="lanes"></div>
+    </section>
+
+    <section class="chart" aria-labelledby="chartTitle">
+      <div class="head">
+        <h2 id="chartTitle">Total AI cost as invoices arrive</h2>
+        <ul class="key"><li><i class="line ai"></i>AI for every invoice</li><li><i class="line code"></i>Hotpath, including writing the code</li></ul>
+      </div>
+      <div id="plot" class="plot"></div>
+      <p id="chartNote" class="note"></p>
+      <details><summary>Show as a table</summary><div id="table"></div></details>
+    </section>
+    </div>
+
+    <div class="col">
+    <section class="break" aria-labelledby="breakTitle">
+      <h2 id="breakTitle">Try to break it</h2>
+      <div id="targets" class="targets" role="group" aria-label="Supplier"></div>
+      <div id="attacks" class="attacks"></div>
+      <button id="edit" class="wide">Edit an invoice yourself</button>
+    </section>
+
+    <section class="feed" aria-labelledby="feedTitle">
+      <h2 id="feedTitle">What the agents are doing</h2>
+      <ol id="feed"></ol>
+    </section>
+    </div>
+  </div>
+</main>
+
+<dialog id="sheet" aria-labelledby="sheetTitle"><div id="sheetBody"></div></dialog>
+<div id="toast" class="toast" role="alert" hidden></div>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

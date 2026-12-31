@@ -1,0 +1,20 @@
+{
+  "name": "hotpath",
+  "version": "1.0.0",
+  "description": "An AI agent that works itself out of a job: it learns a task, writes tested code to replace itself, and steps back in when the world changes.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node src/http/server.js",
+    "test": "node --test test/*.test.js",
+    "benchmark": "node scripts/benchmark.js",
+    "benchmark:live": "node --env-file=.env scripts/benchmark.js --live",
+    "check-ai": "node --env-file=.env scripts/check-ai.js",
+    "start:live": "node --env-file=.env src/http/server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "quickjs-emscripten": "^0.32.0"
+  }
+}

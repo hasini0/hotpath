@@ -1,0 +1,23 @@
+{
+  "mode": "simulated AI, costs estimated",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "invoices": 2000,
+  "handledWithoutAI": 0.791,
+  "codeWithSpotCheck": 0.077,
+  "wrongPaymentsApproved": 0,
+  "attacks": 121,
+  "attacksStopped": 121,
+  "goodInvoicesHeldByMistake": 1,
+  "codeMsMedian": 4.92,
+  "codeMsP95": 7.8,
+  "aiCost": 0.4093,
+  "ofWhichWritingCode": 0.1199,
+  "costIfAIReadEverything": 1.4243,
+  "saved": 0.7126
+}
